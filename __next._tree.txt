@@ -5,4 +5,4 @@
 :HL["/burger/_next/static/media/primaries_bold_aaa-s.p.1tj6fcsyxkuu3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/burger/_next/static/media/shluk_regular_aaa-s.p.1dulkh5ksl2zo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"mlE967d5vXS7KOJdr7ob6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VXoIt_LxsG8i577Dwo3ui","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
